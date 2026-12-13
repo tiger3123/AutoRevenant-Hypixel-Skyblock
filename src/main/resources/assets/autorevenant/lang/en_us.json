@@ -1,0 +1,8 @@
+{
+  "key.category.autorevenant.category": "autoRevenant",
+  "key.category.revenant_observer.controls": "autoRevenant Observer",
+  "key.autorevenant.toggle": "Toggle Auto Revenant",
+  "key.autorevenant.menu": "Open Auto Revenant Menu",
+  "key.autorevenant.abort": "Emergency Abort (Revenant)",
+  "key.revenant_observer.toggle": "Toggle Revenant HUD"
+}

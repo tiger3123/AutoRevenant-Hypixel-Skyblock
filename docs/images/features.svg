@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="revBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d0b12"/>
+      <stop offset="100%" stop-color="#18121c"/>
+    </linearGradient>
+    <linearGradient id="crimsonCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="620" rx="18" fill="url(#revBg)"/>
+  <rect x="1" y="1" width="1198" height="618" rx="17" fill="none" stroke="#3b2638" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="42" y="52" fill="#f8fafc" font-size="24" font-weight="700">AutoRevenant v1.0.5 — Hub Crypts T4/T5 Slayer Architecture</text>
+  <text x="42" y="78" fill="#cbd5e1" font-size="14">Hypixel SkyBlock Revenant Horror T4 &amp; Atoned Horror T5 • Minecraft 26.2 Fabric • TNT &amp; Thermonuclear Dodge</text>
+  <rect x="975" y="34" width="185" height="32" rx="16" fill="#450a0a" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="1067" y="55" text-anchor="middle" fill="#fecdd3" font-size="13" font-weight="600">MC 26.2 • Java 25</text>
+
+  <!-- Left Column: Revenant HUD Mockup -->
+  <rect x="40" y="104" width="460" height="478" rx="14" fill="#16111c" stroke="#3f2b3d" stroke-width="1.5"/>
+  <text x="64" y="138" fill="#fb7185" font-size="13" font-weight="700" letter-spacing="1.2">REVENANT OBSERVER HUD [F6]</text>
+  <rect x="335" y="118" width="142" height="26" rx="13" fill="#064e3b" stroke="#10b981" stroke-width="1"/>
+  <text x="406" y="136" text-anchor="middle" fill="#34d399" font-size="12" font-weight="700">FAILSAFE: CLEAN</text>
+
+  <!-- Boss Card -->
+  <rect x="64" y="156" width="412" height="106" rx="10" fill="#211828" stroke="#4c334a" stroke-width="1"/>
+  <text x="82" y="182" fill="#f8fafc" font-size="15" font-weight="700">Atoned Horror (Tier V)</text>
+  <rect x="320" y="164" width="138" height="24" rx="6" fill="#7f1d1d" stroke="#f97316" stroke-width="1"/>
+  <text x="389" y="180" text-anchor="middle" fill="#fed7aa" font-size="11" font-weight="700">THERMONUCLEAR</text>
+  <text x="82" y="206" fill="#cbd5e1" font-size="12">Strategy: FACETANK / GREEDY_BURST / EVACUATE</text>
+  <rect x="82" y="218" width="376" height="10" rx="5" fill="#0f0a14"/>
+  <rect x="82" y="218" width="290" height="10" rx="5" fill="#e11d48"/>
+  <text x="82" y="248" fill="#fbbf24" font-size="12" font-weight="600">TNT Danger: MEDIUM • Magic Find Swap @ &lt;= 8% HP</text>
+
+  <!-- Thermonuclear Ring Visual -->
+  <rect x="64" y="278" width="200" height="170" rx="10" fill="#211828" stroke="#4c334a" stroke-width="1"/>
+  <text x="80" y="302" fill="#f1f5f9" font-size="13" font-weight="700">Thermo Blast Ring ESP</text>
+  <circle cx="164" cy="368" r="54" fill="#450a0a" fill-opacity="0.45" stroke="#f97316" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="164" cy="368" r="24" fill="#dc2626" fill-opacity="0.35" stroke="#ef4444" stroke-width="1.5"/>
+  <circle cx="164" cy="368" r="6" fill="#fbbf24"/>
+  <circle cx="206" cy="340" r="5" fill="#38bdf8"/>
+  <text x="164" y="438" text-anchor="middle" fill="#fdba74" font-size="11" font-weight="600">Safe Orbit &gt;= 9.5m • AOTV Ready</text>
+
+  <!-- Patrol & Gear Panel -->
+  <rect x="276" y="278" width="200" height="170" rx="10" fill="#211828" stroke="#4c334a" stroke-width="1"/>
+  <text x="292" y="302" fill="#f1f5f9" font-size="13" font-weight="700">Gear &amp; Crypt Patrol</text>
+  <text x="292" y="328" fill="#fb7185" font-size="12">Weapon: AOTS / Reaper</text>
+  <text x="292" y="350" fill="#fdba74" font-size="12">Weave: AUTO_WEAVE</text>
+  <text x="292" y="372" fill="#34d399" font-size="12">Wand + Florid Auto-Heal</text>
+  <text x="292" y="394" fill="#38bdf8" font-size="12">Route: CRYPTS_ALL</text>
+  <text x="292" y="416" fill="#c084fc" font-size="12">Minibosses: Atoned Champ</text>
+  <text x="292" y="438" fill="#cbd5e1" font-size="11">Quest: Auto-Slayer / Abiphone</text>
+
+  <!-- Bottom Strip -->
+  <rect x="64" y="462" width="412" height="98" rx="10" fill="#211828" stroke="#4c334a" stroke-width="1"/>
+  <text x="82" y="486" fill="#f1f5f9" font-size="13" font-weight="700">Combat State Flow</text>
+  <rect x="82" y="502" width="76" height="28" rx="6" fill="#1e293b"/>
+  <text x="120" y="520" text-anchor="middle" fill="#cbd5e1" font-size="11" font-weight="700">PATROL</text>
+  <text x="164" y="520" fill="#64748b" font-size="14">&#x2192;</text>
+  <rect x="178" y="502" width="84" height="28" rx="6" fill="#7f1d1d"/>
+  <text x="220" y="520" text-anchor="middle" fill="#fecaca" font-size="11" font-weight="700">DPS MELEE</text>
+  <text x="268" y="520" fill="#64748b" font-size="14">&#x2192;</text>
+  <rect x="282" y="502" width="86" height="28" rx="6" fill="#9a3412"/>
+  <text x="325" y="520" text-anchor="middle" fill="#fed7aa" font-size="11" font-weight="700">TNT / THERMO</text>
+  <text x="374" y="520" fill="#64748b" font-size="14">&#x2192;</text>
+  <rect x="388" y="502" width="70" height="28" rx="6" fill="#064e3b"/>
+  <text x="423" y="520" text-anchor="middle" fill="#a7f3d0" font-size="11" font-weight="700">QUEST</text>
+  <text x="82" y="548" fill="#94a3b8" font-size="11">[J] Engine  •  [R-Alt] Config  •  [Y] Emergency Abort  •  [F6] HUD</text>
+
+  <!-- Right Column: 4 Feature Cards -->
+  <!-- Card 1 -->
+  <rect x="524" y="104" width="636" height="108" rx="12" fill="url(#crimsonCard)" stroke="#e11d48" stroke-width="1.4"/>
+  <circle cx="566" cy="158" r="24" fill="#4c0519" stroke="#f43f5e" stroke-width="1.5"/>
+  <path d="M554 168 L578 148 M558 148 L574 168" stroke="#fda4af" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="608" y="136" fill="#f8fafc" font-size="17" font-weight="700">1. Revenant Horror T4 &amp; Atoned Horror T5 Combat Engine</text>
+  <text x="608" y="160" fill="#cbd5e1" font-size="13">Dedicated T5 boss detection, Axe of the Shredded right-click weave modes,</text>
+  <text x="608" y="182" fill="#fda4af" font-size="12" font-weight="600">Reaper Armor Enrage shift trigger, T4 Fire Veil Wand &amp; configurable 8% MF weapon swap</text>
+
+  <!-- Card 2 -->
+  <rect x="524" y="228" width="636" height="108" rx="12" fill="#16111c" stroke="#ea580c" stroke-width="1.4"/>
+  <circle cx="566" cy="282" r="24" fill="#431407" stroke="#f97316" stroke-width="1.5"/>
+  <circle cx="566" cy="282" r="11" fill="none" stroke="#fdba74" stroke-width="2.5"/>
+  <circle cx="566" cy="282" r="4" fill="#ef4444"/>
+  <text x="608" y="260" fill="#f8fafc" font-size="17" font-weight="700">2. TNT Rain Avoidance &amp; 4-Mode Thermonuclear Strategy</text>
+  <text x="608" y="284" fill="#cbd5e1" font-size="13">Predicts T5 TNT blast danger &amp; boss Thermonuclear spin-up with 4 strategies:</text>
+  <text x="608" y="306" fill="#fdba74" font-size="12" font-weight="600">Facetank Melee • Burst 2.5s then Evacuate • Immediate Evacuate (&gt;9.5m) • Finish if Killable</text>
+
+  <!-- Card 3 -->
+  <rect x="524" y="352" width="636" height="108" rx="12" fill="#16111c" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="566" cy="406" r="24" fill="#082f49" stroke="#38bdf8" stroke-width="1.5"/>
+  <rect x="556" y="396" width="20" height="20" rx="4" fill="none" stroke="#7dd3fc" stroke-width="2.3"/>
+  <text x="608" y="384" fill="#f8fafc" font-size="17" font-weight="700">3. Smart Hub Crypts Patrol Planner &amp; Baritone Pathing</text>
+  <text x="608" y="408" fill="#cbd5e1" font-size="13">Routes between Crypt Ghouls, Golden Ghouls, and Surface Graveyard with CryptGridPathfinder,</text>
+  <text x="608" y="430" fill="#7dd3fc" font-size="12" font-weight="600">priority miniboss targeting (Revenant Champion / Deformed / Atoned) &amp; AOTV gap-closing</text>
+
+  <!-- Card 4 -->
+  <rect x="524" y="476" width="636" height="106" rx="12" fill="#16111c" stroke="#059669" stroke-width="1.4"/>
+  <circle cx="566" cy="529" r="24" fill="#022c22" stroke="#34d399" stroke-width="1.5"/>
+  <path d="M556 529 L563 536 L577 520" stroke="#6ee7b7" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="608" y="508" fill="#f8fafc" font-size="17" font-weight="700">4. Auto Maddox / Abiphone Questing, World ESP &amp; Failsafes</text>
+  <text x="608" y="532" fill="#cbd5e1" font-size="13">Automates Slayer quest restarts via Hypixel Auto-Slayer, Abiphone, /call slayer, or Batphone,</text>
+  <text x="608" y="554" fill="#6ee7b7" font-size="12" font-weight="600">renders 3D TNT/Thermo ESP rings, and protects against Watchdog checks &amp; Void falls</text>
+</svg>

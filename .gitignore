@@ -1,0 +1,10 @@
+build/
+logs/
+outputs/
+config/
+.DS_Store
+*.class
+*.jar
+*.log
+.gradle/
+run/

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "autorevenant",
+  "version": "1.0.5+26.2",
+  "name": "autoRevenant",
+  "description": "Revenant Horror T4 & T5 (Atoned Horror) encounter tracking, TNT/Thermonuclear avoidance, and Hub Crypts Slayer controller.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "local.revenant.fabric.RevenantObserverClient",
+      "local.revenant.engine.AutoRevenantMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "baritone": "1.19.0",
+    "fabric-lifecycle-events-v1": "*",
+    "fabric-key-mapping-api-v1": "*",
+    "fabric-message-api-v1": "*",
+    "fabric-rendering-v1": "*"
+  }
+}
