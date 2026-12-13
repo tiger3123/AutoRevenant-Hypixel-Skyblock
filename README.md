@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="docs/images/banner.png" alt="AutoRevenant — Hypixel SkyBlock Revenant Horror T4 & T5 Auto Slayer Banner" width="100%"/>
-
 # AutoRevenant — Hypixel SkyBlock Revenant Horror T4 & T5 (Atoned Horror) Auto Slayer (MC 26.2 Fabric)
 
 **Automated Revenant Horror Tier IV & Tier V (Atoned Horror) Zombie Slayer Mod for Minecraft 26.2 Fabric — featuring Smart Hub Crypts & Golden Ghoul Patrol, TNT & Thermonuclear Blast Dodge, AOTS Weave, Auto-Maddox/Abiphone Questing, World ESP & Watchdog Failsafes.**
